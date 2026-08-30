@@ -17,6 +17,6 @@ Ambient-pressure record broken at **151 K** (Hg-1223, pressure-quench). SuperC a
 ## Structure (Phase 1 sealed)
 Literature, status, concrete questions, AI screening notes, REBCO lineage, ethics, index, simulation stubs.
 
-**Cross-link:** [Fusion Abundance](https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor-Fusion-Abundance) | [Protein Design](https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor-Protein-Molecular-Design)
+**Cross-link:** [Fusion Abundance](https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor-Fusion-Abundance) | [Protein Design](https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor-Protein-Molecular-Design) | [GCD archive](https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor-Cernohajev-GCD-Archive) (16.65 T is an Ampere-turn headline, not a GCD-derived magnet program)
 
 **Thunder locked. Zero-loss abundance.**
